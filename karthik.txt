@@ -1,4 +1,4 @@
 echo "Heloo boss how aer you?"
 echo date
 ls -ltr
-echo "Mera boss dumbass hai"
+echo "Mera boss dumbass hai? Do u know the reason?"
